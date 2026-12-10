@@ -1,0 +1,9 @@
+{
+  "appName": "BT/WiFi Mouse With File Transfer",
+  "packageName": "com.slm.btmouse",
+  "versionName": "1.3.7",
+  "versionCode": 10307,
+  "apkUrl": "https://github.com/Salimtech353/SLM_Appstore/raw/refs/heads/main/BT-mouse-release.apk",
+  "newFeatures": "Add Updating system",
+  "updatedAt": "2026-12-10T16:28:19Z"
+}
